@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "internal_consistency": "PASS",
+  "archived_reproduction": "MATCH",
+  "experiments_checked": 36,
+  "fold_scores_checked": 180,
+  "rf_archived_comparisons": 8,
+  "max_rf_prediction_difference_CAD": 5.122274160385132e-08,
+  "ridge_archived_comparisons": 4,
+  "geographic_rows_checked": 5024,
+  "archive_differences": [],
+  "note": "Internal checks validate the rerun. Archived reproduction compares it with prior results."
+}

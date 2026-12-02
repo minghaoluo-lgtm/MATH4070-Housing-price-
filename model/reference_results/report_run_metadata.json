@@ -1,0 +1,163 @@
+{
+  "status": "complete",
+  "completed_at_utc": "2026-12-02T04:49:40.660759+00:00",
+  "python": "3.14.10",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "versions": {
+    "numpy": "2.3.5",
+    "pandas": "2.3.3",
+    "scipy": "1.17.0",
+    "scikit-learn": "1.8.0",
+    "matplotlib": "3.10.8",
+    "openpyxl": "3.1.5",
+    "threadpoolctl": "3.6.0"
+  },
+  "data_sha256": {
+    "train.csv": "e94a5e2146888b936a678da05d3b31de0458172da914e3065e8352f86d75eceb",
+    "folds.csv": "3fed04844aedcb46e8a53198bc33c972bb3df2376fe1536da577316300875a22",
+    "boundary.geojson": "b0cb58077f5b3a47e0e56a68913c6980cfaf39d37d7d020fd91b60650c480233",
+    "profile.xlsx": "9a3c372907e9de09407d847398703146a9cfc0f5b2217446fd61ab8ab35345eb"
+  },
+  "code_sha256": {
+    "run_experiments.py": "814bca81d58430c0f755b556a242a72524bbd7d3beb54856aed39a2821080818",
+    "model/__init__.py": "bc5ec582231172d0ff309a280e75c5b32a2ef8c840b17543b2a2af145787dca1",
+    "model/evaluation.py": "5563109c7eb6f44790e0245aa4114b27374767954fdf81ad3241f522383b0f91",
+    "model/linear_model.py": "c49697da695c0dcd7b4b120235f9d42007173902476a5db268e34edf1dcf8603",
+    "model/location_features.py": "537f50f36efa966cb512b719c09b15f4351c145db36421d95883a7500db0b8b3",
+    "model/preprocess.py": "e2541ee41ac2ad915b5af40aea38f9636e988ac50e401042a5f68ff70c8bc16a",
+    "model/random_forest_model.py": "64b355f90a0c3af283e467ee4678d41abd4effecd017b1c0b9bd9d252e37843f",
+    "model/results_report.py": "13ee37069d86a59babcc6d15dad221dae325eb694ab040ecd6799ad9bc72bd6d",
+    "model/ridge_model.py": "20f214e87e1b3e09e170df96a450a64f685e5ab71e21f42468cf1ead74497fb8",
+    "model/run_experiments.py": "4e9b5cc8516a03bbe0daf104b292a5477e2c8329d9c56361fc218cb1a0304150",
+    "model/verify_results.py": "5c27293527a66b6a33e991aef885f8608d3dcd51267f2bc812da164517ce05de"
+  },
+  "models": [
+    "linear",
+    "ridge",
+    "random_forest"
+  ],
+  "targets": [
+    "raw",
+    "log"
+  ],
+  "locations": [
+    "no_location",
+    "coordinates",
+    "listing",
+    "coords_listing",
+    "coords_listing_official",
+    "coords_listing_census"
+  ],
+  "features": {
+    "no_location": {
+      "numeric": [
+        "estimated_area_sqft",
+        "bedrooms",
+        "bathrooms",
+        "list_year",
+        "list_month"
+      ],
+      "categorical": [
+        "home_type"
+      ]
+    },
+    "coordinates": {
+      "numeric": [
+        "estimated_area_sqft",
+        "bedrooms",
+        "bathrooms",
+        "list_year",
+        "list_month",
+        "latitude",
+        "longitude"
+      ],
+      "categorical": [
+        "home_type"
+      ]
+    },
+    "listing": {
+      "numeric": [
+        "estimated_area_sqft",
+        "bedrooms",
+        "bathrooms",
+        "list_year",
+        "list_month"
+      ],
+      "categorical": [
+        "home_type",
+        "neighbourhood"
+      ]
+    },
+    "coords_listing": {
+      "numeric": [
+        "estimated_area_sqft",
+        "bedrooms",
+        "bathrooms",
+        "list_year",
+        "list_month",
+        "latitude",
+        "longitude"
+      ],
+      "categorical": [
+        "home_type",
+        "neighbourhood"
+      ]
+    },
+    "coords_listing_official": {
+      "numeric": [
+        "estimated_area_sqft",
+        "bedrooms",
+        "bathrooms",
+        "list_year",
+        "list_month",
+        "latitude",
+        "longitude"
+      ],
+      "categorical": [
+        "home_type",
+        "neighbourhood",
+        "official_neighbourhood"
+      ]
+    },
+    "coords_listing_census": {
+      "numeric": [
+        "estimated_area_sqft",
+        "bedrooms",
+        "bathrooms",
+        "list_year",
+        "list_month",
+        "latitude",
+        "longitude",
+        "household_income",
+        "apartment_share"
+      ],
+      "categorical": [
+        "home_type",
+        "neighbourhood"
+      ]
+    }
+  },
+  "rows": 5024,
+  "fold_counts": {
+    "1": 1005,
+    "2": 1005,
+    "3": 1005,
+    "4": 1005,
+    "5": 1004
+  },
+  "ridge_alpha": 100.0,
+  "forest_parameters": {
+    "n_estimators": 150,
+    "max_depth": 15,
+    "min_samples_leaf": 2,
+    "random_state": 42,
+    "n_jobs": 2,
+    "bootstrap": true,
+    "max_features": 1.0
+  },
+  "log_inverse": "exp, no smearing correction",
+  "prediction_clipping": false,
+  "evaluation": "Historical grouped five-fold OOF; reused exploratory folds, not fresh independent test",
+  "estimated_area_provenance_verified": false,
+  "elapsed_seconds": 86.06245768600002
+}

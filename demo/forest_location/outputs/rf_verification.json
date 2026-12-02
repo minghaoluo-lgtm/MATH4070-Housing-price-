@@ -1,0 +1,31 @@
+{
+  "model": "original No location [raw]",
+  "features": [
+    "estimated_area_sqft",
+    "bedrooms",
+    "bathrooms",
+    "list_year",
+    "list_month",
+    "home_type"
+  ],
+  "parameters": {
+    "n_estimators": 150,
+    "max_depth": 15,
+    "min_samples_leaf": 2,
+    "random_state": 42,
+    "n_jobs": 2
+  },
+  "fit_rows": 4019,
+  "fold": 1,
+  "validation_rows": 1005,
+  "example_ids": [
+    5660,
+    5808,
+    4480,
+    4776,
+    8816,
+    8856
+  ],
+  "max_difference_from_archived_predictions_CAD": 1.862645149230957e-09,
+  "bootstrap_leaf_means_verified": true
+}

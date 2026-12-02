@@ -1,0 +1,9 @@
+{
+  "five_fold_no_location_ridge": {
+    "MAE_CAD": 324381.1549617675,
+    "RMSE_CAD": 691339.2285202385,
+    "R_squared": 0.6950410084101198
+  },
+  "matches_archived_metrics": true,
+  "input_matches_original_train": true
+}

@@ -1,0 +1,2 @@
+model,target,n,MAE_CAD,RMSE_CAD,R2,Mean_Signed_Error_CAD,negative_predictions
+training_median,raw,5024,721733.7609056529,1326423.2823707655,-0.12259554452746357,-438197.63902667194,0

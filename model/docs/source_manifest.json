@@ -1,0 +1,45 @@
+{
+  "description": "Input and retained-demo provenance. Paths below name previous project deliveries, not remote downloads.",
+  "retained_demos": [
+    {
+      "submitted_path": "demo/forest_location/location_demo.py",
+      "earlier_project_path": "Housing_Two_Demos/location_demo.py",
+      "unchanged": true,
+      "sha256": "56fc6079b8eb41bf6dafae8f62fc016f66cf4153b2572569e1d5001128d696e0"
+    },
+    {
+      "submitted_path": "demo/forest_location/random_forest_demo.py",
+      "earlier_project_path": "Housing_Two_Demos/random_forest_demo.py",
+      "unchanged": true,
+      "sha256": "857374b91b77f195ae8c398769d967f56fe5bc75737d8251d7ad935415a448c2"
+    },
+    {
+      "submitted_path": "demo/ridge/ridge_demo.py",
+      "earlier_project_path": "Housing_Ridge_Demo/ridge_demo.py",
+      "unchanged": true,
+      "sha256": "d20317119a14ca1f55dd31206f3c94f7417a87a9854bb8d5caefaea5a96d7607"
+    }
+  ],
+  "data": [
+    {
+      "path": "model/data/boundary.geojson",
+      "source": "Location_Study.zip / Location_Study/data/boundary.geojson",
+      "sha256": "b0cb58077f5b3a47e0e56a68913c6980cfaf39d37d7d020fd91b60650c480233"
+    },
+    {
+      "path": "model/data/folds.csv",
+      "source": "Location_Study.zip / Location_Study/data/folds.csv",
+      "sha256": "3fed04844aedcb46e8a53198bc33c972bb3df2376fe1536da577316300875a22"
+    },
+    {
+      "path": "model/data/profile.xlsx",
+      "source": "Location_Study.zip / Location_Study/data/profile.xlsx",
+      "sha256": "9a3c372907e9de09407d847398703146a9cfc0f5b2217446fd61ab8ab35345eb"
+    },
+    {
+      "path": "model/data/train.csv",
+      "source": "Location_Study.zip / Location_Study/data/train.csv",
+      "sha256": "e94a5e2146888b936a678da05d3b31de0458172da914e3065e8352f86d75eceb"
+    }
+  ]
+}

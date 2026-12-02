@@ -1,0 +1,18 @@
+{
+  "model": "Original Ridge A. No location, raw price, alpha=100",
+  "train_rows": 4019,
+  "validation_rows": 1005,
+  "examples": [
+    5660,
+    5808,
+    4480,
+    4776,
+    8816,
+    8856
+  ],
+  "feature_count": 11,
+  "intercept_CAD": 1192005.9510770398,
+  "closed_form_max_coefficient_difference_CAD": 4.656612873077393e-10,
+  "max_prediction_sum_difference_CAD": 2.3283064365386963e-10,
+  "objective_at_alpha100_minimized_among_displayed_fits": true
+}
